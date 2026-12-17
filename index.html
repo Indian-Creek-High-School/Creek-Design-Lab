@@ -1,80 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Creek Design Lab</title>
-    <link rel="stylesheet" href="index.css">
-    <link rel="icon" type="image/png" href="./favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Creek Design Lab</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="icon" type="image/png" href="favicon.png">
 </head>
-
 <body>
-
-    <!-- Header -->
-    <header>
-        <h1>Creek Design Lab</h1>
-        <p>Welcome to Creek Design lab!</p>
-    </header>
-
-    <!-- Navigation -->
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Products</a>
-        <a href="#contact">Contact</a>
+  <header>
+    <a class="brand" href="index.html"><img src="favicon.png" alt="">Creek Design Lab</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <div class="dropdown">
+        <a href="shop.html">Shop ▾</a>
+        <div class="menu">
+          <a href="shop.html#apparel">Apparel</a>
+          <a href="shop.html#accessories">Accessories</a>
+          <a href="shop.html#home-goods">Home goods</a>
+        </div>
+      </div>
+      <a href="order.html">Order</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
     </nav>
-
-    <!-- Main Content -->
-    <main>
-
-        <!-- Home Section - COHEN AND BRAXTON SNEED -->
-        <section id="home">
-            <h2>Welcome</h2>
-            <p>Explore products, created by your Creek Design Lab students.</p>
-        </section>
-            
-
-        <!-- About Section - KAIDEN AND EVAN -->
-        <section id="about">
-            <hr>
-            <h2>About Us</h2>
-            <p>Creek Design Lab is a unique, student-run business located within Indian Creek High School. Dedicated to providing hands-on learning and workforce-ready skills, Creek Design Lab focuses on training qualified and competent students, helping them become college-ready and workforce-experienced individuals.</p>
-
-            <p>The products sold are made by the Indian Creek design lab. This site was created by students in the computer science class of 2029 and will continue to be updated.</p>
-            
-            <hr>
-        </section>
-
-        <!-- Products Section - BRAXTON OWENS and LOCHARD -->
-<section id="services">
-    <h2>Our Products</h2>
-    <p>We sell Creek school spirit wear.</p>
-    <img src="KeyChainCoding.jpg" alt="Indian Creek logo key chain" >
-    <img src="BlueCreekKeyChainCoding.jpg" alt="Blue Creek key chain">
-    <img src="CreekKeyChainCoding.jpg" alt="Creek key chain">
-    <img src="BravesCrewneckSwatshirtFullcolor.jpg" alt="Braves crewneck grey">
-    <img src="BravesNationWhiteLongsleave.jpg" alt="Braves Nation white long sleeve shirt">
-    <img src="BravesNationBlackT-shirt.jpg" alt="Braves Nation black T-shirt">
-    <img src="BravesNationBlackSweatshirt.jpg" alt="Braves Nation black sweatshirt">
-    <img src="BravesPinkCrewneckSweater.jpg" alt="Braves pink crewneck sweater">
-    <img src="BravesNationWhiteT-Shirt.jpg" alt="Braves Nation white T-shirt">
-    <img src="BravesRedCrewneckSweater.jpg" alt="Braves red crewneck sweater">
-    <img src="BravesNationGreyT-shirt.jpg" alt="Braves Nation grey T-shirt">
-    <img src="TouchdownSeasonT-shirt.jpg" alt="Touchdown season T-shirt">
-</section>
-
-        <!-- Contact Section - CAM -->
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>For more information about our products, contact Indian Creek High School.</p>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2026 Creek Design Lab</p>
-    </footer>
-
+  </header>
+  <main>
+  <section class="hero">
+    <div>
+      <h1>Creek spirit wear, made by Creek students</h1>
+      <p>Creek Design Lab is a student-run business at Indian Creek High School.</p>
+      <a class="button" href="shop.html">Shop products</a>
+    </div>
+    <img src="BravesCrewneckSwatshirtFullcolor.jpg" alt="Grey Braves crewneck sweatshirt">
+  </section>
+  <h2>This season</h2>
+  <div class="grid">
+    <article class="product">
+      <img src="BravesNationBlackSweatshirt.jpg" alt="Braves Nation black hoodie" loading="lazy">
+      <h3>Braves Nation black hoodie</h3>
+      <p>Sizes and colors coming soon.</p>
+      <p class="price">$00.00</p>
+      <a class="button" href="https://example.com">Order on EventLink</a>
+    </article>
+    <article class="product">
+      <img src="BravesNationWhiteT-Shirt.jpg" alt="Braves Nation white T-shirt" loading="lazy">
+      <h3>Braves Nation white T-shirt</h3>
+      <p>Sizes and colors coming soon.</p>
+      <p class="price">$00.00</p>
+      <a class="button" href="https://example.com">Order on EventLink</a>
+    </article>
+    <article class="product">
+      <img src="KeyChainCoding.jpg" alt="IC logo keychain" loading="lazy">
+      <h3>IC logo keychain</h3>
+      <p>Color options coming soon.</p>
+      <p class="price">$00.00</p>
+      <a class="button" href="https://example.com">Order on EventLink</a>
+    </article>
+  </div>
+  </main>
+  <footer>
+    <p>Creek Design Lab, Indian Creek High School</p>
+    <p><a href="https://example.com">Facebook</a> <a href="https://example.com">Instagram</a> <a href="https://example.com">X</a></p>
+    <p>&copy; 2026 Creek Design Lab</p>
+  </footer>
 </body>
 </html>

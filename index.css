@@ -1,15 +1,54 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f9;
-  margin: 40px;
-}
+/* Change the school colors here */
+:root { --red: #b3141d; --blue: #14286b; --ink: #1d2233; --bg: #f3f5fa; --card: #fff; }
 
-h1 {
-  color: #2b547e;
-}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Trebuchet MS", Arial, sans-serif; font-size: 18px; line-height: 1.6; color: var(--ink); background: var(--bg); }
+h1, h2, h3 { font-family: "Arial Narrow", "Roboto Condensed", Impact, sans-serif; color: var(--blue); line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0 0 16px; }
+h2 { font-size: 2rem; margin-top: 48px; border-bottom: 4px solid var(--red); }
+a { color: var(--blue); }
+a:focus-visible { outline: 3px solid #f2a900; outline-offset: 2px; }
+main { max-width: 1100px; margin: auto; padding: 32px 20px 64px; }
 
-p {
-  color: #333333;
-  font-size: 18px;
- margin-bottom: 30px;
+/* Header and navigation */
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 20px; background: var(--blue); border-bottom: 6px solid var(--red); }
+header a { color: #fff; text-decoration: none; }
+.brand { display: flex; align-items: center; gap: 10px; font-size: 1.4rem; font-weight: bold; }
+.brand img { width: 52px; height: 52px; border-radius: 50%; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a { display: block; padding: 8px 12px; }
+nav a:hover, nav a[aria-current] { background: var(--red); }
+.dropdown { position: relative; }
+.menu { display: none; position: absolute; left: 0; top: 100%; min-width: 180px; background: var(--blue); z-index: 2; }
+.dropdown:hover .menu, .dropdown:focus-within .menu { display: block; }
+
+/* Buttons */
+.button { display: inline-block; padding: 10px 20px; background: var(--red); color: #fff; font-weight: bold; text-decoration: none; border-radius: 4px; text-align: center; }
+.button:hover { background: var(--blue); }
+
+/* Home banner */
+.hero { display: grid; grid-template-columns: 3fr 2fr; gap: 32px; align-items: center; }
+.hero img { width: 100%; height: 480px; object-fit: cover; border-radius: 8px; }
+
+/* Product cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
+.product { display: flex; flex-direction: column; background: var(--card); padding: 14px; border-radius: 8px; }
+.product img, .nophoto { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+.nophoto { display: grid; place-items: center; background: #dde2ef; }
+.product h3 { margin: 12px 0 0; font-size: 1.35rem; }
+.product p { margin: 4px 0; }
+.price { font-weight: bold; color: var(--red); font-size: 1.3rem; }
+.product .button { margin-top: auto; }
+
+/* Gallery */
+.gallery { columns: 3 240px; column-gap: 16px; }
+.gallery img { width: 100%; margin-bottom: 16px; border-radius: 6px; }
+
+footer { background: var(--blue); color: #fff; text-align: center; padding: 20px; }
+footer a { color: #fff; margin: 0 8px; }
+
+@media (max-width: 700px) {
+  .hero { grid-template-columns: 1fr; }
+  .menu { display: none !important; }
 }
